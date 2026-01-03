@@ -2,6 +2,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from app.config import Config
+from app.utils.paths import resource_path
 
 
 @dataclass(frozen=True)
@@ -28,7 +29,7 @@ def build_profiles(cfg: Config) -> dict[str, MacroProfile]:
             steps=[
                 MacroStep(
                     name="handshake",
-                    template_paths=[Path("assets/images/hand.jpeg")],
+                    template_paths=[resource_path("assets/images/hand.jpeg")],
                 ),
             ],
             threshold=cfg.threshold,
@@ -42,28 +43,28 @@ def build_profiles(cfg: Config) -> dict[str, MacroProfile]:
                 MacroStep(
                     name="hospital",
                     template_paths=[
-                        Path("assets/images/hospital_1.jpeg"),
-                        Path("assets/images/hospital_2.jpeg"),
+                        resource_path("assets/images/hospital_1.jpeg"),
+                        resource_path("assets/images/hospital_2.jpeg"),
                     ],
                 ),
                 MacroStep(
                     name="heal_btn",
-                    template_paths=[Path("assets/images/heal_btn.jpeg")],
+                    template_paths=[resource_path("assets/images/heal_btn.jpeg")],
                 ),
                 MacroStep(
                     name="ask_help",
                     template_paths=[
-                        Path("assets/images/ask_help_1.jpeg"),
-                        Path("assets/images/ask_help_2.jpeg"),
-                        Path("assets/images/ask_help_3.jpeg"),
-                        Path("assets/images/ask_help_4.jpeg"),
+                        resource_path("assets/images/ask_help_1.jpeg"),
+                        resource_path("assets/images/ask_help_2.jpeg"),
+                        resource_path("assets/images/ask_help_3.jpeg"),
+                        resource_path("assets/images/ask_help_4.jpeg"),
                     ],
                 ),
                 MacroStep(
                     name="get_troops_lvl_8",
                     template_paths=[
-                        Path("assets/images/get_troops_lvl_8_1.jpeg"),
-                        Path("assets/images/get_troops_lvl_8_2.jpeg"),
+                        resource_path("assets/images/get_troops_lvl_8_1.jpeg"),
+                        resource_path("assets/images/get_troops_lvl_8_2.jpeg"),
                     ],
                     timeout_seconds=300,
                 ),

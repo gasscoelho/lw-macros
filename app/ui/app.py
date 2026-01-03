@@ -1,11 +1,11 @@
 import tkinter as tk
-from pathlib import Path
 from typing import Callable, Literal, TypedDict
 
 import customtkinter as ctk
 
 from app.config import Config
 from app.core.manager import MacroManager
+from app.utils.paths import resource_path
 
 VoidFn = Callable[[], None]
 
@@ -40,7 +40,7 @@ ACCENT_DARKER = "#D8AD16"
 TAB_BG = "#141414"
 TAB_ACTIVE = "#1f1f1f"
 FONT_FAMILY = "Inter"
-FONT_PATH = Path("assets/fonts/inter.ttf")
+FONT_PATH = resource_path("assets/fonts/inter.ttf")
 
 
 def _font(size: int, weight: Literal["normal", "bold"] | None = None) -> ctk.CTkFont:
@@ -304,7 +304,7 @@ def create_app() -> ctk.CTk:
     root.geometry("960x720")
     root.minsize(1024, 640)
     root.configure(fg_color=BG_COLOR)
-    icon_path = Path("assets/images/app.ico")
+    icon_path = resource_path("assets/images/app.ico")
     if icon_path.exists():
         root.iconbitmap(str(icon_path))
 
