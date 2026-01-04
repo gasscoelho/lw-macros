@@ -29,7 +29,7 @@ def png_to_ico(
 
 def main():
     png_to_ico(
-        png_path=BASE_DIR / "assets" / "images" / "app-icon-256.png",
+        png_path=BASE_DIR / "assets" / "images" / "app-icon-1024.png",
         ico_path=BASE_DIR / "assets" / "images" / "app.ico",
     )
 
