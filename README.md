@@ -3,6 +3,19 @@
 A desktop automation tool for the Last War mobile game, featuring a modern GUI built with CustomTkinter. Automate repetitive tasks like helping friends and healing soldiers using computer vision and mouse automation.
 
 <!-- images -->
+_main screen_
+<img width="1025" height="752" alt="image" src="https://github.com/user-attachments/assets/768e8ae0-5ccc-49b6-bac6-b19fca4b9838" />
+
+---
+
+_configuration screen_
+<img width="1022" height="749" alt="image" src="https://github.com/user-attachments/assets/9263ee80-31d3-455d-9973-1dc851e371fe" />
+
+---
+
+_activity screen_
+<img width="1022" height="749" alt="image" src="https://github.com/user-attachments/assets/9c25b9b2-6f84-484a-96b1-3900ad89f505" />
+
 
 ## Features
 
