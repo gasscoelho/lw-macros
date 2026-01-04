@@ -2,9 +2,11 @@
 
 A desktop automation tool for the Last War mobile game, featuring a modern GUI built with CustomTkinter. Automate repetitive tasks like helping friends and healing soldiers using computer vision and mouse automation.
 
+<!-- images -->
+
 ## Features
 
-- 🎮 **Automated Macros**
+- **Automated Macros**
   - **Help Friends**: Automatically clicks handshake icons to help alliance members
   - **Auto Heal Soldiers**: Multi-step automation for healing troops (Hospital → Heal → Ask Help → Get Troops)
   
@@ -78,7 +80,7 @@ python -m pip install -e .
 python -m app.ui.app
 ```
 
-### CLI Mode
+### CLI Mode (Deprecated)
 ```bash
 python -m app.main
 ```
